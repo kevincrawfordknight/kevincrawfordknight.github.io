@@ -192,12 +192,12 @@ h1, h2 {
   justify-content: center;
 }
 .button-grid.pair a {
-  text-decoration: none;
-  color: #333;
+  display: block;
+  width: 100px;
+  margin: 0 auto;
 }
 .button-grid.pair img {
   display: block;
-  margin: 0 auto;
 }
 .button-grid.pair figcaption {
   text-align: center;
