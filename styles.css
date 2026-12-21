@@ -186,6 +186,26 @@ h1, h2 {
   transform: translateY(-3px);
 }
 
+/* ------------- Two boxes side by side, with captions (video-series/index.html) ------------- */
+.button-grid.pair {
+  grid-template-columns: repeat(2, auto);
+  justify-content: center;
+}
+.button-grid.pair a {
+  text-decoration: none;
+  color: #333;
+}
+.button-grid.pair img {
+  display: block;
+  margin: 0 auto;
+}
+.button-grid.pair figcaption {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
 /* ------------- Book Cover ------------- */
 .book-cover {
   display: block;
@@ -225,14 +245,6 @@ h1, h2 {
   margin-top: 8px;
   font-size: 0.85em;
   color: #333;
-}
-/* wide (16:9) thumbs shrink to fit narrow screens (video-series/index.html) */
-.thumbs-fit .thumb {
-  max-width: 100%;
-}
-.thumbs-fit .thumb img {
-  max-width: 100%;
-  height: auto;
 }
 
 /* ------------- Article Cards ------------- */
