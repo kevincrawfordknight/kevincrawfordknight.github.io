@@ -226,6 +226,14 @@ h1, h2 {
   font-size: 0.85em;
   color: #333;
 }
+/* wide (16:9) thumbs shrink to fit narrow screens (video-series/index.html) */
+.thumbs-fit .thumb {
+  max-width: 100%;
+}
+.thumbs-fit .thumb img {
+  max-width: 100%;
+  height: auto;
+}
 
 /* ------------- Article Cards ------------- */
 .article-list {
