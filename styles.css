@@ -186,6 +186,24 @@ h1, h2 {
   transform: translateY(-3px);
 }
 
+/* ------------- Two boxes side by side, with captions (video-series/index.html) ------------- */
+.button-grid.pair {
+  grid-template-columns: repeat(2, 100px);
+  justify-content: center;
+}
+.button-grid.pair a {
+  text-decoration: none;
+  color: #333;
+}
+.button-grid.pair img {
+  display: block;
+}
+.button-grid.pair figcaption {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 0.85em;
+}
+
 /* ------------- Book Cover ------------- */
 .book-cover {
   display: block;
